@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+typer
+pandas
+openpyxl
+requests
+jinja2
+pytest
+httpx
+sqlalchemy

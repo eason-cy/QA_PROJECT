@@ -1,0 +1,1759 @@
+<html xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:x="urn:schemas-microsoft-com:office:excel" xmlns="http://www.w3.org/TR/REC-html40">
+ <head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta name="ProgId" content="Excel.Sheet">
+  <meta name="Generator" content="WPS Office ET">
+  <!--[if gte mso 9]>
+   <xml>
+    <o:DocumentProperties>
+     <o:Created>2025-12-04T13:49:54</o:Created>
+     <o:LastAuthor>陈艺</o:LastAuthor>
+     <o:LastSaved>2025-12-04T13:50:07</o:LastSaved>
+    </o:DocumentProperties>
+    <o:CustomDocumentProperties>
+     <o:ICV dt:dt="string">BA281D684F1B49AEA3651A74DB5EF6CF_12</o:ICV>
+     <o:KSOProductBuildVer dt:dt="string">2052-12.1.0.23542</o:KSOProductBuildVer>
+    </o:CustomDocumentProperties>
+   </xml>
+  <![endif]-->
+  <style>
+<!-- @page
+	{margin:1.00in 0.75in 1.00in 0.75in;
+	mso-header-margin:0.50in;
+	mso-footer-margin:0.50in;}
+tr
+	{mso-height-source:auto;
+	mso-ruby-visibility:none;}
+col
+	{mso-width-source:auto;
+	mso-ruby-visibility:none;}
+br
+	{mso-data-placement:same-cell;}
+.font0
+	{color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;}
+.font1
+	{color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"Arial";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;}
+.font2
+	{color:#000000;
+	font-size:24.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"Arial";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;}
+.font3
+	{color:#000000;
+	font-size:18.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"Arial";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;}
+.font4
+	{color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;}
+.font5
+	{color:#000000;
+	font-size:11.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"Arial";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;}
+.font6
+	{color:#FF0000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"Arial";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;}
+.font7
+	{color:#FFA500;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"Arial";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;}
+.font8
+	{color:#008000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"Arial";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;}
+.font9
+	{color:#0000FF;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:underline;
+	text-underline-style:single;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;}
+.font10
+	{color:#800080;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:underline;
+	text-underline-style:single;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;}
+.font11
+	{color:#FF0000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:0;}
+.font12
+	{color:#44546A;
+	font-size:18.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;}
+.font13
+	{color:#7F7F7F;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:italic;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:0;}
+.font14
+	{color:#44546A;
+	font-size:15.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;}
+.font15
+	{color:#44546A;
+	font-size:13.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;}
+.font16
+	{color:#44546A;
+	font-size:11.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;}
+.font17
+	{color:#3F3F76;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:0;}
+.font18
+	{color:#3F3F3F;
+	font-size:11.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:0;}
+.font19
+	{color:#FA7D00;
+	font-size:11.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:0;}
+.font20
+	{color:#FFFFFF;
+	font-size:11.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:0;}
+.font21
+	{color:#FA7D00;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:0;}
+.font22
+	{color:#000000;
+	font-size:11.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:0;}
+.font23
+	{color:#006100;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:0;}
+.font24
+	{color:#9C0006;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:0;}
+.font25
+	{color:#9C6500;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:0;}
+.font26
+	{color:#FFFFFF;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:0;}
+.font27
+	{color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:0;}
+.style0
+	{mso-number-format:"General";
+	text-align:general;
+	vertical-align:middle;
+	white-space:nowrap;
+	mso-rotate:0;
+	mso-pattern:auto;
+	mso-background-source:auto;
+	color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	border:none;
+	mso-protection:locked visible;
+	mso-style-name:"常规";
+	mso-style-id:0;}
+.style16
+	{mso-number-format:"_ * \#\,\#\#0\.00_ \;_ * \\-\#\,\#\#0\.00_ \;_ * \0022-\0022??_ \;_ \@_ ";
+	mso-style-name:"千位分隔";
+	mso-style-id:3;}
+.style17
+	{mso-number-format:"_ \0022\00A5\0022* \#\,\#\#0\.00_ \;_ \0022\00A5\0022* \\-\#\,\#\#0\.00_ \;_ \0022\00A5\0022* \0022-\0022??_ \;_ \@_ ";
+	mso-style-name:"货币";
+	mso-style-id:4;}
+.style18
+	{mso-number-format:"0%";
+	mso-style-name:"百分比";
+	mso-style-id:5;}
+.style19
+	{mso-number-format:"_ * \#\,\#\#0_ \;_ * \\-\#\,\#\#0_ \;_ * \0022-\0022_ \;_ \@_ ";
+	mso-style-name:"千位分隔[0]";
+	mso-style-id:6;}
+.style20
+	{mso-number-format:"_ \0022\00A5\0022* \#\,\#\#0_ \;_ \0022\00A5\0022* \\-\#\,\#\#0_ \;_ \0022\00A5\0022* \0022-\0022_ \;_ \@_ ";
+	mso-style-name:"货币[0]";
+	mso-style-id:7;}
+.style21
+	{color:#0000FF;
+	font-size:11.0pt;
+	text-decoration:underline;
+	text-underline-style:single;
+	font-family:宋体;
+	mso-style-name:"超链接";
+	mso-style-id:8;}
+.style22
+	{color:#800080;
+	font-size:11.0pt;
+	text-decoration:underline;
+	text-underline-style:single;
+	font-family:宋体;
+	mso-style-name:"已访问的超链接";
+	mso-style-id:9;}
+.style23
+	{mso-pattern:auto none;
+	background:#FFFFCC;
+	border:.5pt solid #B2B2B2;
+	mso-style-name:"注释";}
+.style24
+	{color:#FF0000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"警告文本";}
+.style25
+	{color:#44546A;
+	font-size:18.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	mso-style-name:"标题";}
+.style26
+	{color:#7F7F7F;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:italic;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"解释性文本";}
+.style27
+	{color:#44546A;
+	font-size:15.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	border-bottom:1.0pt solid #5B9BD5;
+	mso-style-name:"标题 1";}
+.style28
+	{color:#44546A;
+	font-size:13.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	border-bottom:1.0pt solid #5B9BD5;
+	mso-style-name:"标题 2";}
+.style29
+	{color:#44546A;
+	font-size:11.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	border-bottom:1.0pt solid #ACCCEA;
+	mso-style-name:"标题 3";}
+.style30
+	{color:#44546A;
+	font-size:11.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	mso-style-name:"标题 4";}
+.style31
+	{mso-pattern:auto none;
+	background:#FFCC99;
+	color:#3F3F76;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	border:.5pt solid #7F7F7F;
+	mso-style-name:"输入";}
+.style32
+	{mso-pattern:auto none;
+	background:#F2F2F2;
+	color:#3F3F3F;
+	font-size:11.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	border:.5pt solid #3F3F3F;
+	mso-style-name:"输出";}
+.style33
+	{mso-pattern:auto none;
+	background:#F2F2F2;
+	color:#FA7D00;
+	font-size:11.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	border:.5pt solid #7F7F7F;
+	mso-style-name:"计算";}
+.style34
+	{mso-pattern:auto none;
+	background:#A5A5A5;
+	color:#FFFFFF;
+	font-size:11.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	border:2.0pt double #3F3F3F;
+	mso-style-name:"检查单元格";}
+.style35
+	{color:#FA7D00;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	border-bottom:2.0pt double #FF8001;
+	mso-style-name:"链接单元格";}
+.style36
+	{color:#000000;
+	font-size:11.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	border-top:.5pt solid #5B9BD5;
+	border-bottom:2.0pt double #5B9BD5;
+	mso-style-name:"汇总";}
+.style37
+	{mso-pattern:auto none;
+	background:#C6EFCE;
+	color:#006100;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"好";}
+.style38
+	{mso-pattern:auto none;
+	background:#FFC7CE;
+	color:#9C0006;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"差";}
+.style39
+	{mso-pattern:auto none;
+	background:#FFEB9C;
+	color:#9C6500;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"适中";}
+.style40
+	{mso-pattern:auto none;
+	background:#5B9BD5;
+	color:#FFFFFF;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"强调文字颜色 1";}
+.style41
+	{mso-pattern:auto none;
+	background:#DDEBF7;
+	color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"20% - 强调文字颜色 1";}
+.style42
+	{mso-pattern:auto none;
+	background:#BDD7EE;
+	color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"40% - 强调文字颜色 1";}
+.style43
+	{mso-pattern:auto none;
+	background:#9BC2E6;
+	color:#FFFFFF;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"60% - 强调文字颜色 1";}
+.style44
+	{mso-pattern:auto none;
+	background:#ED7D31;
+	color:#FFFFFF;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"强调文字颜色 2";}
+.style45
+	{mso-pattern:auto none;
+	background:#FCE4D6;
+	color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"20% - 强调文字颜色 2";}
+.style46
+	{mso-pattern:auto none;
+	background:#F8CBAD;
+	color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"40% - 强调文字颜色 2";}
+.style47
+	{mso-pattern:auto none;
+	background:#F4B084;
+	color:#FFFFFF;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"60% - 强调文字颜色 2";}
+.style48
+	{mso-pattern:auto none;
+	background:#A5A5A5;
+	color:#FFFFFF;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"强调文字颜色 3";}
+.style49
+	{mso-pattern:auto none;
+	background:#EDEDED;
+	color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"20% - 强调文字颜色 3";}
+.style50
+	{mso-pattern:auto none;
+	background:#DBDBDB;
+	color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"40% - 强调文字颜色 3";}
+.style51
+	{mso-pattern:auto none;
+	background:#C9C9C9;
+	color:#FFFFFF;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"60% - 强调文字颜色 3";}
+.style52
+	{mso-pattern:auto none;
+	background:#FFC000;
+	color:#FFFFFF;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"强调文字颜色 4";}
+.style53
+	{mso-pattern:auto none;
+	background:#FFF2CC;
+	color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"20% - 强调文字颜色 4";}
+.style54
+	{mso-pattern:auto none;
+	background:#FFE699;
+	color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"40% - 强调文字颜色 4";}
+.style55
+	{mso-pattern:auto none;
+	background:#FFD966;
+	color:#FFFFFF;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"60% - 强调文字颜色 4";}
+.style56
+	{mso-pattern:auto none;
+	background:#4472C4;
+	color:#FFFFFF;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"强调文字颜色 5";}
+.style57
+	{mso-pattern:auto none;
+	background:#D9E1F2;
+	color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"20% - 强调文字颜色 5";}
+.style58
+	{mso-pattern:auto none;
+	background:#B4C6E7;
+	color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"40% - 强调文字颜色 5";}
+.style59
+	{mso-pattern:auto none;
+	background:#8EA9DB;
+	color:#FFFFFF;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"60% - 强调文字颜色 5";}
+.style60
+	{mso-pattern:auto none;
+	background:#70AD47;
+	color:#FFFFFF;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"强调文字颜色 6";}
+.style61
+	{mso-pattern:auto none;
+	background:#E2EFDA;
+	color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"20% - 强调文字颜色 6";}
+.style62
+	{mso-pattern:auto none;
+	background:#C6E0B4;
+	color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"40% - 强调文字颜色 6";}
+.style63
+	{mso-pattern:auto none;
+	background:#A9D08E;
+	color:#FFFFFF;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"60% - 强调文字颜色 6";}
+td
+	{mso-style-parent:style0;
+	padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	mso-number-format:"General";
+	text-align:general;
+	vertical-align:middle;
+	white-space:nowrap;
+	mso-rotate:0;
+	mso-pattern:auto;
+	mso-background-source:auto;
+	color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	border:none;
+	mso-protection:locked visible;}
+.xl65
+	{mso-style-parent:style0;
+	font-family:Arial;
+	mso-font-charset:134;}
+.xl66
+	{mso-style-parent:style0;
+	text-align:center;
+	white-space:normal;
+	font-size:24.0pt;
+	font-weight:700;
+	font-family:Arial;
+	mso-font-charset:134;}
+.xl67
+	{mso-style-parent:style0;
+	text-align:center;
+	white-space:normal;
+	font-size:18.0pt;
+	font-weight:700;
+	font-family:Arial;
+	mso-font-charset:134;}
+.xl68
+	{mso-style-parent:style0;
+	text-align:center;
+	white-space:normal;
+	mso-font-charset:134;}
+.xl69
+	{mso-style-parent:style0;
+	text-align:center;
+	white-space:normal;
+	font-family:Arial;
+	mso-font-charset:134;}
+.xl70
+	{mso-style-parent:style0;
+	text-align:left;
+	vertical-align:top;
+	white-space:normal;
+	font-weight:700;
+	font-family:Arial;
+	mso-font-charset:134;
+	border:1.0pt solid #DDDDDD;}
+.xl71
+	{mso-style-parent:style0;
+	text-align:left;
+	vertical-align:top;
+	white-space:normal;
+	font-family:Arial;
+	mso-font-charset:134;
+	border:1.0pt solid #DDDDDD;}
+.xl72
+	{mso-style-parent:style0;
+	text-align:left;
+	vertical-align:top;
+	white-space:normal;
+	font-family:Arial;
+	mso-font-charset:134;
+	border-left:1.0pt solid #DDDDDD;
+	border-top:1.0pt solid #DDDDDD;
+	border-right:1.0pt solid #DDDDDD;}
+.xl73
+	{mso-style-parent:style0;
+	text-align:left;
+	vertical-align:top;
+	white-space:normal;
+	color:#FF0000;
+	font-family:Arial;
+	mso-font-charset:134;
+	border:1.0pt solid #DDDDDD;}
+.xl74
+	{mso-style-parent:style0;
+	text-align:left;
+	vertical-align:top;
+	white-space:normal;
+	font-family:Arial;
+	mso-font-charset:134;
+	border-left:1.0pt solid #DDDDDD;
+	border-right:1.0pt solid #DDDDDD;}
+.xl75
+	{mso-style-parent:style0;
+	font-family:Arial;
+	mso-font-charset:134;
+	border-left:1.0pt solid #DDDDDD;
+	border-right:1.0pt solid #DDDDDD;
+	border-bottom:1.0pt solid #DDDDDD;}
+.xl76
+	{mso-style-parent:style0;
+	text-align:left;
+	vertical-align:top;
+	white-space:normal;
+	font-family:Arial;
+	mso-font-charset:134;
+	border-left:1.0pt solid #DDDDDD;
+	border-right:1.0pt solid #DDDDDD;
+	border-bottom:1.0pt solid #DDDDDD;}
+.xl77
+	{mso-style-parent:style0;
+	text-align:left;
+	vertical-align:top;
+	white-space:normal;
+	color:#FFA500;
+	font-family:Arial;
+	mso-font-charset:134;
+	border:1.0pt solid #DDDDDD;}
+.xl78
+	{mso-style-parent:style0;
+	font-family:Arial;
+	mso-font-charset:134;
+	border-left:1.0pt solid #DDDDDD;
+	border-right:1.0pt solid #DDDDDD;}
+.xl79
+	{mso-style-parent:style0;
+	text-align:left;
+	vertical-align:top;
+	white-space:normal;
+	color:#008000;
+	font-family:Arial;
+	mso-font-charset:134;
+	border:1.0pt solid #DDDDDD;}
+ -->  </style>
+  <!--[if gte mso 9]>
+   <xml>
+    <x:ExcelWorkbook>
+     <x:ExcelWorksheets>
+      <x:ExcelWorksheet>
+       <x:Name>测试用例文档</x:Name>
+       <x:WorksheetOptions>
+        <x:DefaultRowHeight>285</x:DefaultRowHeight>
+        <x:Selected/>
+        <x:Panes>
+         <x:Pane>
+          <x:Number>3</x:Number>
+          <x:ActiveCol>0</x:ActiveCol>
+          <x:ActiveRow>4</x:ActiveRow>
+          <x:RangeSelection>A5:K5</x:RangeSelection>
+         </x:Pane>
+        </x:Panes>
+        <x:DoNotDisplayGridlines/>
+        <x:ProtectContents>False</x:ProtectContents>
+        <x:ProtectObjects>False</x:ProtectObjects>
+        <x:ProtectScenarios>False</x:ProtectScenarios>
+        <x:Print>
+         <x:PaperSizeIndex>9</x:PaperSizeIndex>
+        </x:Print>
+       </x:WorksheetOptions>
+      </x:ExcelWorksheet>
+     </x:ExcelWorksheets>
+     <x:ProtectStructure>False</x:ProtectStructure>
+     <x:ProtectWindows>False</x:ProtectWindows>
+     <x:WindowHeight>12255</x:WindowHeight>
+     <x:WindowWidth>28800</x:WindowWidth>
+    </x:ExcelWorkbook>
+   </xml>
+  <![endif]-->
+ </head>
+ <body link="blue" vlink="purple" class="xl65">
+  <table width="1840" border="0" cellpadding="0" cellspacing="0" style='width:1380.00pt;border-collapse:collapse;table-layout:fixed;'>
+   <col width="96" class="xl65" style='mso-width-source:userset;mso-width-alt:3072;'/>
+   <col width="125" class="xl65" style='mso-width-source:userset;mso-width-alt:4000;'/>
+   <col width="266" class="xl65" style='mso-width-source:userset;mso-width-alt:8512;'/>
+   <col width="334" span="2" class="xl65" style='mso-width-source:userset;mso-width-alt:10688;'/>
+   <col width="286" class="xl65" style='mso-width-source:userset;mso-width-alt:9152;'/>
+   <col width="78" span="2" class="xl65" style='mso-width-source:userset;mso-width-alt:2496;'/>
+   <col width="104" class="xl65" style='mso-width-source:userset;mso-width-alt:3328;'/>
+   <col width="61" class="xl65" style='mso-width-source:userset;mso-width-alt:1952;'/>
+   <col width="78" class="xl65" style='mso-width-source:userset;mso-width-alt:2496;'/>
+   <col width="72" span="245" class="xl65" style='mso-width-source:userset;mso-width-alt:2304;'/>
+   <tr height="42" style='height:31.50pt;mso-height-source:userset;mso-height-alt:630;'>
+    <td class="xl66" height="42" width="1840" colspan="11" style='height:31.50pt;width:1380.00pt;border-right:none;border-bottom:none;' x:str>数据一致性校验服务</td>
+   </tr>
+   <tr height="19" style='height:14.25pt;'>
+    <td height="19" style='height:14.25pt;'></td>
+    <td class="xl65" colspan="10" style='mso-ignore:colspan;'></td>
+   </tr>
+   <tr height="31" style='height:23.25pt;mso-height-source:userset;mso-height-alt:465;'>
+    <td class="xl67" height="31" colspan="11" style='height:23.25pt;border-right:none;border-bottom:none;' x:str>测试用例文档</td>
+   </tr>
+   <tr height="19" style='height:14.25pt;'>
+    <td height="19" style='height:14.25pt;'></td>
+    <td class="xl65" colspan="10" style='mso-ignore:colspan;'></td>
+   </tr>
+   <tr height="19" style='height:14.25pt;mso-height-source:userset;mso-height-alt:285;'>
+    <td class="xl68" height="19" colspan="11" style='height:14.25pt;border-right:none;border-bottom:none;' x:str>版本：<font class="font1">2.0 | </font><font class="font4">日期：</font><font class="font1">2025-12-04 | </font><font class="font4">作者：陈艺</font></td>
+   </tr>
+   <tr height="19" style='height:14.25pt;'>
+    <td height="19" style='height:14.25pt;'></td>
+    <td class="xl65" colspan="10" style='mso-ignore:colspan;'></td>
+   </tr>
+   <tr height="21" style='height:15.75pt;'>
+    <td class="xl70" height="21" style='height:15.75pt;' x:str>测试用例ID</td>
+    <td class="xl70" x:str>测试模块</td>
+    <td class="xl70" x:str>测试标题</td>
+    <td class="xl70" x:str>前置条件</td>
+    <td class="xl70" x:str>测试步骤</td>
+    <td class="xl70" x:str>预期结果</td>
+    <td class="xl70" x:str>实际结果</td>
+    <td class="xl70" x:str>测试状态</td>
+    <td class="xl70" x:str>测试类型</td>
+    <td class="xl70" x:str>优先级</td>
+    <td class="xl70" x:str>重要级别</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;mso-height-source:userset;mso-height-alt:300;'>
+    <td class="xl71" height="60" rowspan="3" style='height:45.00pt;border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>TC-001</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>手动URL比对</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>正常比对两个Excel文件（无差异）</td>
+    <td class="xl72" x:str>1. 服务已启动</td>
+    <td class="xl72" x:str>1. 调用POST /api/v1/compare/urls</td>
+    <td class="xl72" x:str>1. 返回状态码200</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>功能测试</td>
+    <td class="xl73" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>高</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>核心</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl74" x:str>2. 存在两个内容完全一致的Excel文件URL</td>
+    <td class="xl74" x:str>2. 传入两个内容一致的Excel文件URL</td>
+    <td class="xl74" x:str>2. is_match字段为True</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl75"></td>
+    <td class="xl76" x:str>3. 查看返回结果</td>
+    <td class="xl76" x:str>3. 差异详情为空</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;mso-height-source:userset;mso-height-alt:300;'>
+    <td class="xl71" height="60" rowspan="3" style='height:45.00pt;border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>TC-002</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>手动URL比对</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>正常比对两个Excel文件（有差异）</td>
+    <td class="xl72" x:str>1. 服务已启动</td>
+    <td class="xl72" x:str>1. 调用POST /api/v1/compare/urls</td>
+    <td class="xl72" x:str>1. 返回状态码200</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>功能测试</td>
+    <td class="xl73" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>高</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>核心</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl74" x:str>2. 存在两个内容不一致的Excel文件URL</td>
+    <td class="xl74" x:str>2. 传入两个内容不一致的Excel文件URL</td>
+    <td class="xl74" x:str>2. is_match字段为False</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl75"></td>
+    <td class="xl76" x:str>3. 查看返回结果</td>
+    <td class="xl76" x:str>3. 差异详情包含具体差异信息</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;mso-height-source:userset;mso-height-alt:300;'>
+    <td class="xl71" height="60" rowspan="3" style='height:45.00pt;border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>TC-003</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>TaskID自动比对</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>正常TaskID比对（有差异）</td>
+    <td class="xl72" x:str>1. 服务已启动</td>
+    <td class="xl72" x:str>1. 调用POST /api/v1/compare/task</td>
+    <td class="xl72" x:str>1. 返回状态码200</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>功能测试</td>
+    <td class="xl73" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>高</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>核心</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl74" x:str>2. 数据库中存在有效的TaskID配置</td>
+    <td class="xl74" x:str>2. 传入有效的TaskID（如task_1001）</td>
+    <td class="xl74" x:str>2. is_match字段为False</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl75"></td>
+    <td class="xl76" x:str>3. 查看返回结果</td>
+    <td class="xl76" x:str>3. 差异详情包含具体差异信息</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;mso-height-source:userset;mso-height-alt:300;'>
+    <td class="xl71" height="60" rowspan="3" style='height:45.00pt;border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>TC-004</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>异步任务</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>提交异步任务</td>
+    <td class="xl72" x:str>1. 服务已启动</td>
+    <td class="xl72" x:str>1. 调用POST /api/v1/async/submit</td>
+    <td class="xl72" x:str>1. 返回状态码200</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>功能测试</td>
+    <td class="xl73" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>高</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>核心</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl74" x:str>2. 数据库中存在有效的TaskID配置</td>
+    <td class="xl74" x:str>2. 传入有效的TaskID</td>
+    <td class="xl74" x:str>2. 包含execution_id和query_url</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl75"></td>
+    <td class="xl76" x:str>3. 查看返回结果</td>
+    <td class="xl76" x:str>3. 任务状态为PENDING</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;mso-height-source:userset;mso-height-alt:300;'>
+    <td class="xl71" height="60" rowspan="3" style='height:45.00pt;border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>TC-005</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>异步任务</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>查询异步任务状态</td>
+    <td class="xl72" x:str>1. 服务已启动</td>
+    <td class="xl72" x:str>1. 调用GET /api/v1/task/{execution_id}/status</td>
+    <td class="xl72" x:str>1. 返回状态码200</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>功能测试</td>
+    <td class="xl73" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>高</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>核心</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl74" x:str>2. 已提交异步任务并获得execution_id</td>
+    <td class="xl74" x:str>2. 查看返回结果</td>
+    <td class="xl74" x:str>2. 包含任务状态、创建时间</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl75"></td>
+    <td class="xl75"></td>
+    <td class="xl76" x:str>3. 任务完成后包含report字段</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;mso-height-source:userset;mso-height-alt:300;'>
+    <td class="xl71" height="60" rowspan="3" style='height:45.00pt;border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>TC-006</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>HTML报告</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>生成HTML报告</td>
+    <td class="xl72" x:str>1. 服务已启动</td>
+    <td class="xl72" x:str>1. 调用GET /api/v1/task/{execution_id}/report</td>
+    <td class="xl72" x:str>1. 返回状态码200</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>功能测试</td>
+    <td class="xl73" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>高</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>核心</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl74" x:str>2. 存在已完成的异步任务execution_id</td>
+    <td class="xl74" x:str>2. 查看返回结果</td>
+    <td class="xl74" x:str>2. 返回HTML格式报告</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl75"></td>
+    <td class="xl75"></td>
+    <td class="xl76" x:str>3. 报告包含比对结果和差异详情</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;mso-height-source:userset;mso-height-alt:300;'>
+    <td class="xl71" height="60" rowspan="3" style='height:45.00pt;border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>TC-007</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>手动URL比对</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>超大Excel文件处理（10万行）</td>
+    <td class="xl72" x:str>1. 服务已启动</td>
+    <td class="xl72" x:str>1. 调用POST /api/v1/compare/urls</td>
+    <td class="xl72" x:str>1. 返回状态码200</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>边界条件测试</td>
+    <td class="xl77" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>中</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>重要</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl74" x:str>2. 存在10万行数据的Excel文件URL</td>
+    <td class="xl74" x:str>2. 传入两个10万行数据的Excel文件URL</td>
+    <td class="xl74" x:str>2. 比对时间&lt;5分钟</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl75"></td>
+    <td class="xl76" x:str>3. 查看返回结果</td>
+    <td class="xl76" x:str>3. 内存占用&lt;2GB</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;mso-height-source:userset;mso-height-alt:300;'>
+    <td class="xl71" height="60" rowspan="3" style='height:45.00pt;border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>TC-008</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>手动URL比对</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>极短URL处理</td>
+    <td class="xl72" x:str>1. 服务已启动</td>
+    <td class="xl72" x:str>1. 调用POST /api/v1/compare/urls</td>
+    <td class="xl72" x:str>1. 返回状态码200</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>边界条件测试</td>
+    <td class="xl77" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>中</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>重要</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl74" x:str>2. 存在长度&lt;5字符的有效URL</td>
+    <td class="xl74" x:str>2. 传入极短URL</td>
+    <td class="xl74" x:str>2. 正确处理URL</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl75"></td>
+    <td class="xl76" x:str>3. 查看返回结果</td>
+    <td class="xl75"></td>
+   </tr>
+   <tr height="20" style='height:15.00pt;mso-height-source:userset;mso-height-alt:300;'>
+    <td class="xl71" height="60" rowspan="3" style='height:45.00pt;border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>TC-009</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>手动URL比对</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>超长URL处理</td>
+    <td class="xl72" x:str>1. 服务已启动</td>
+    <td class="xl72" x:str>1. 调用POST /api/v1/compare/urls</td>
+    <td class="xl72" x:str>1. 返回状态码200</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>边界条件测试</td>
+    <td class="xl77" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>中</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>重要</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl74" x:str>2. 存在长度&gt;1000字符的有效URL</td>
+    <td class="xl74" x:str>2. 传入超长URL</td>
+    <td class="xl74" x:str>2. 正确处理URL</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl75"></td>
+    <td class="xl76" x:str>3. 查看返回结果</td>
+    <td class="xl75"></td>
+   </tr>
+   <tr height="20" style='height:15.00pt;mso-height-source:userset;mso-height-alt:300;'>
+    <td class="xl71" height="60" rowspan="3" style='height:45.00pt;border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>TC-010</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>TaskID自动比对</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>特殊字符TaskID</td>
+    <td class="xl72" x:str>1. 服务已启动</td>
+    <td class="xl72" x:str>1. 调用POST /api/v1/compare/task</td>
+    <td class="xl72" x:str>1. 返回状态码200</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>边界条件测试</td>
+    <td class="xl77" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>中</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>重要</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl74" x:str>2. 数据库中存在含特殊字符的TaskID配置</td>
+    <td class="xl74" x:str>2. 传入含特殊字符的TaskID</td>
+    <td class="xl74" x:str>2. 正确处理TaskID</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl75"></td>
+    <td class="xl76" x:str>3. 查看返回结果</td>
+    <td class="xl75"></td>
+   </tr>
+   <tr height="20" style='height:15.00pt;mso-height-source:userset;mso-height-alt:300;'>
+    <td class="xl71" height="60" rowspan="3" style='height:45.00pt;border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>TC-011</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>手动URL比对</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>无效URL处理</td>
+    <td class="xl72" x:str>1. 服务已启动</td>
+    <td class="xl72" x:str>1. 调用POST /api/v1/compare/urls</td>
+    <td class="xl72" x:str>1. 返回状态码400</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>异常场景测试</td>
+    <td class="xl73" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>高</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>核心</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl74" x:str>2. 准备一个无效的URL</td>
+    <td class="xl74" x:str>2. 传入一个无效URL和一个有效URL</td>
+    <td class="xl74" x:str>2. 包含具体错误信息</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl75"></td>
+    <td class="xl76" x:str>3. 查看返回结果</td>
+    <td class="xl75"></td>
+   </tr>
+   <tr height="20" style='height:15.00pt;mso-height-source:userset;mso-height-alt:300;'>
+    <td class="xl71" height="79" rowspan="3" style='height:59.25pt;border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>TC-012</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>手动URL比对</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>非Excel文件处理</td>
+    <td class="xl72" x:str>1. 服务已启动</td>
+    <td class="xl72" x:str>1. 调用POST /api/v1/compare/urls</td>
+    <td class="xl72" x:str>1. 返回状态码400</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>异常场景测试</td>
+    <td class="xl73" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>高</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>核心</td>
+   </tr>
+   <tr height="39" style='height:29.25pt;'>
+    <td class="xl74" x:str>2. 准备一个非Excel文件的URL（如txt文件）</td>
+    <td class="xl74" x:str>2. 传入一个非Excel文件URL和一个有效Excel URL</td>
+    <td class="xl74" x:str>2. 包含具体错误信息</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl75"></td>
+    <td class="xl76" x:str>3. 查看返回结果</td>
+    <td class="xl75"></td>
+   </tr>
+   <tr height="20" style='height:15.00pt;mso-height-source:userset;mso-height-alt:300;'>
+    <td class="xl71" height="60" rowspan="3" style='height:45.00pt;border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>TC-013</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>TaskID自动比对</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>不存在的TaskID处理</td>
+    <td class="xl72" x:str>1. 服务已启动</td>
+    <td class="xl72" x:str>1. 调用POST /api/v1/compare/task</td>
+    <td class="xl72" x:str>1. 返回状态码404</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>异常场景测试</td>
+    <td class="xl73" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>高</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>核心</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl74" x:str>2. 准备一个不存在的TaskID</td>
+    <td class="xl74" x:str>2. 传入不存在的TaskID（如task_9999）</td>
+    <td class="xl74" x:str>2. 包含&quot;任务不存在&quot;的错误信息</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl75"></td>
+    <td class="xl76" x:str>3. 查看返回结果</td>
+    <td class="xl75"></td>
+   </tr>
+   <tr height="20" style='height:15.00pt;mso-height-source:userset;mso-height-alt:300;'>
+    <td class="xl71" height="60" rowspan="3" style='height:45.00pt;border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>TC-014</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>TaskID自动比对</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>数据库连接失败处理</td>
+    <td class="xl72" x:str>1. 服务已启动</td>
+    <td class="xl72" x:str>1. 调用POST /api/v1/compare/task</td>
+    <td class="xl72" x:str>1. 返回状态码503</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>异常场景测试</td>
+    <td class="xl73" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>高</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>核心</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl74" x:str>2. 断开数据库连接</td>
+    <td class="xl74" x:str>2. 传入有效的TaskID</td>
+    <td class="xl74" x:str>2. 包含&quot;数据库连接失败&quot;的错误信息</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl75"></td>
+    <td class="xl76" x:str>3. 查看返回结果</td>
+    <td class="xl75"></td>
+   </tr>
+   <tr height="20" style='height:15.00pt;mso-height-source:userset;mso-height-alt:300;'>
+    <td class="xl71" height="60" rowspan="3" style='height:45.00pt;border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>TC-015</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>异步任务</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>提交不存在的TaskID异步任务</td>
+    <td class="xl72" x:str>1. 服务已启动</td>
+    <td class="xl72" x:str>1. 调用POST /api/v1/async/submit</td>
+    <td class="xl72" x:str>1. 返回状态码404</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>异常场景测试</td>
+    <td class="xl73" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>高</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>核心</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl74" x:str>2. 准备一个不存在的TaskID</td>
+    <td class="xl74" x:str>2. 传入不存在的TaskID</td>
+    <td class="xl74" x:str>2. 包含&quot;任务配置不存在&quot;的错误信息</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl75"></td>
+    <td class="xl76" x:str>3. 查看返回结果</td>
+    <td class="xl75"></td>
+   </tr>
+   <tr height="20" style='height:15.00pt;mso-height-source:userset;mso-height-alt:300;'>
+    <td class="xl71" height="40" rowspan="2" style='height:30.00pt;border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>TC-016</td>
+    <td class="xl71" rowspan="2" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>HTML报告</td>
+    <td class="xl71" rowspan="2" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>未完成任务生成报告</td>
+    <td class="xl72" x:str>1. 服务已启动</td>
+    <td class="xl72" x:str>1. 调用GET /api/v1/task/{execution_id}/report</td>
+    <td class="xl72" x:str>1. 返回状态码200</td>
+    <td class="xl71" rowspan="2" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="2" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="2" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>异常场景测试</td>
+    <td class="xl77" rowspan="2" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>中</td>
+    <td class="xl71" rowspan="2" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>重要</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl76" x:str>2. 存在未完成的异步任务execution_id</td>
+    <td class="xl76" x:str>2. 查看返回结果</td>
+    <td class="xl76" x:str>2. 包含&quot;任务尚未完成&quot;的提示信息</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;mso-height-source:userset;mso-height-alt:300;'>
+    <td class="xl71" height="80" rowspan="4" style='height:60.00pt;border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>TC-017</td>
+    <td class="xl71" rowspan="4" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>服务兼容性</td>
+    <td class="xl71" rowspan="4" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>不同Python版本兼容</td>
+    <td class="xl72" x:str>1. 已安装Python 3.10、3.11、3.12</td>
+    <td class="xl72" x:str>1. 在Python 3.10环境下启动服务</td>
+    <td class="xl72" x:str>1. 服务在所有Python版本下正常启动</td>
+    <td class="xl71" rowspan="4" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="4" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="4" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>兼容性测试</td>
+    <td class="xl77" rowspan="4" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>中</td>
+    <td class="xl71" rowspan="4" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>重要</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl74" x:str>2. 服务可在不同Python版本下启动</td>
+    <td class="xl74" x:str>2. 执行核心功能测试</td>
+    <td class="xl74" x:str>2. 核心功能测试通过</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl78"></td>
+    <td class="xl74" x:str>3. 在Python 3.11环境下重复步骤1-2</td>
+    <td class="xl78"></td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl75"></td>
+    <td class="xl76" x:str>4. 在Python 3.12环境下重复步骤1-2</td>
+    <td class="xl75"></td>
+   </tr>
+   <tr height="20" style='height:15.00pt;mso-height-source:userset;mso-height-alt:300;'>
+    <td class="xl71" height="40" rowspan="2" style='height:30.00pt;border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>TC-018</td>
+    <td class="xl71" rowspan="2" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>API兼容性</td>
+    <td class="xl71" rowspan="2" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>旧版本API请求兼容</td>
+    <td class="xl72" x:str>1. 服务已启动</td>
+    <td class="xl72" x:str>1. 发送旧版本API请求</td>
+    <td class="xl72" x:str>1. 返回状态码200</td>
+    <td class="xl71" rowspan="2" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="2" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="2" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>兼容性测试</td>
+    <td class="xl77" rowspan="2" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>中</td>
+    <td class="xl71" rowspan="2" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>重要</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl76" x:str>2. 准备旧版本API请求</td>
+    <td class="xl76" x:str>2. 查看返回结果</td>
+    <td class="xl76" x:str>2. 正确处理旧版本请求</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;mso-height-source:userset;mso-height-alt:300;'>
+    <td class="xl71" height="80" rowspan="4" style='height:60.00pt;border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>TC-019</td>
+    <td class="xl71" rowspan="4" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>浏览器兼容性</td>
+    <td class="xl71" rowspan="4" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>HTML报告在不同浏览器中显示</td>
+    <td class="xl72" x:str>1. 服务已启动</td>
+    <td class="xl72" x:str>1. 在Chrome浏览器中访问HTML报告</td>
+    <td class="xl72" x:str>1. 报告在所有浏览器中正常显示</td>
+    <td class="xl71" rowspan="4" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="4" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="4" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>兼容性测试</td>
+    <td class="xl79" rowspan="4" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>低</td>
+    <td class="xl71" rowspan="4" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>一般</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl74" x:str>2. 存在已完成的异步任务execution_id</td>
+    <td class="xl74" x:str>2. 在Firefox浏览器中访问HTML报告</td>
+    <td class="xl74" x:str>2. 格式正确，无乱码</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl78"></td>
+    <td class="xl74" x:str>3. 在Safari浏览器中访问HTML报告</td>
+    <td class="xl78"></td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl75"></td>
+    <td class="xl76" x:str>4. 在Edge浏览器中访问HTML报告</td>
+    <td class="xl75"></td>
+   </tr>
+   <tr height="20" style='height:15.00pt;mso-height-source:userset;mso-height-alt:300;'>
+    <td class="xl71" height="60" rowspan="3" style='height:45.00pt;border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>TC-020</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>并发测试</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>10个并发任务提交</td>
+    <td class="xl72" x:str>1. 服务已启动</td>
+    <td class="xl72" x:str>1. 同时提交10个异步任务</td>
+    <td class="xl72" x:str>1. 所有任务成功提交</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>性能测试</td>
+    <td class="xl73" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>高</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>核心</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl74" x:str>2. 数据库中存在有效的TaskID配置</td>
+    <td class="xl74" x:str>2. 等待所有任务完成</td>
+    <td class="xl74" x:str>2. 所有任务成功完成</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl75"></td>
+    <td class="xl76" x:str>3. 验证所有任务结果</td>
+    <td class="xl76" x:str>3. 比对结果准确</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;mso-height-source:userset;mso-height-alt:300;'>
+    <td class="xl71" height="80" rowspan="4" style='height:60.00pt;border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>TC-021</td>
+    <td class="xl71" rowspan="4" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>并发测试</td>
+    <td class="xl71" rowspan="4" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>50个并发任务提交（峰值负载）</td>
+    <td class="xl72" x:str>1. 服务已启动</td>
+    <td class="xl72" x:str>1. 同时提交50个异步任务</td>
+    <td class="xl72" x:str>1. 所有任务成功提交</td>
+    <td class="xl71" rowspan="4" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="4" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="4" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>性能测试</td>
+    <td class="xl73" rowspan="4" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>高</td>
+    <td class="xl71" rowspan="4" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>核心</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl74" x:str>2. 数据库中存在有效的TaskID配置</td>
+    <td class="xl74" x:str>2. 监控系统资源使用情况</td>
+    <td class="xl74" x:str>2. 系统CPU使用率不超过80%</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl78"></td>
+    <td class="xl74" x:str>3. 等待所有任务完成</td>
+    <td class="xl74" x:str>3. 内存使用率不超过80%</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl75"></td>
+    <td class="xl76" x:str>4. 验证所有任务结果</td>
+    <td class="xl76" x:str>4. 所有任务在合理时间内完成</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;mso-height-source:userset;mso-height-alt:300;'>
+    <td class="xl71" height="60" rowspan="3" style='height:45.00pt;border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>TC-022</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>性能测试</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>24小时持续高负载</td>
+    <td class="xl72" x:str>1. 服务已启动</td>
+    <td class="xl72" x:str>1. 持续24小时提交异步任务</td>
+    <td class="xl72" x:str>1. 服务稳定运行24小时</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>性能测试</td>
+    <td class="xl77" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>中</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>重要</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl74" x:str>2. 数据库中存在有效的TaskID配置</td>
+    <td class="xl74" x:str>2. 每小时记录系统资源使用情况</td>
+    <td class="xl74" x:str>2. 无内存泄漏</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl75"></td>
+    <td class="xl76" x:str>3. 验证所有任务结果</td>
+    <td class="xl76" x:str>3. 任务成功率&gt;99%</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;mso-height-source:userset;mso-height-alt:300;'>
+    <td class="xl71" height="79" rowspan="3" style='height:59.25pt;border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>TC-023</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>安全测试</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>SQL注入防护</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>1. 服务已启动</td>
+    <td class="xl72" x:str>1. 调用POST /api/v1/compare/task</td>
+    <td class="xl72" x:str>1. 返回状态码404或500</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>安全测试</td>
+    <td class="xl73" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>高</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>核心</td>
+   </tr>
+   <tr height="39" style='height:29.25pt;'>
+    <td class="xl74" x:str>2. 传入包含SQL注入的TaskID（如&quot;task_1001' OR 1=1 --&quot;）</td>
+    <td class="xl74" x:str>2. 系统未执行恶意SQL</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl76" x:str>3. 查看返回结果</td>
+    <td class="xl76" x:str>3. 服务正常运行</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;mso-height-source:userset;mso-height-alt:300;'>
+    <td class="xl71" height="79" rowspan="3" style='height:59.25pt;border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>TC-024</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>安全测试</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>路径遍历防护</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>1. 服务已启动</td>
+    <td class="xl72" x:str>1. 调用POST /api/v1/compare/urls</td>
+    <td class="xl72" x:str>1. 返回状态码400</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>安全测试</td>
+    <td class="xl73" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>高</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>核心</td>
+   </tr>
+   <tr height="39" style='height:29.25pt;'>
+    <td class="xl74" x:str>2. 传入包含路径遍历的URL（如&quot;file:///etc/passwd&quot;）</td>
+    <td class="xl74" x:str>2. 系统未访问敏感文件</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl76" x:str>3. 查看返回结果</td>
+    <td class="xl76" x:str>3. 服务正常运行</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;mso-height-source:userset;mso-height-alt:300;'>
+    <td class="xl71" height="80" rowspan="4" style='height:60.00pt;border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>TC-025</td>
+    <td class="xl71" rowspan="4" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>安全测试</td>
+    <td class="xl71" rowspan="4" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>XSS防护测试</td>
+    <td class="xl72" x:str>1. 服务已启动</td>
+    <td class="xl72" x:str>1. 调用POST /api/v1/compare/task</td>
+    <td class="xl72" x:str>1. XSS代码被正确编码</td>
+    <td class="xl71" rowspan="4" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>未通过</td>
+    <td class="xl71" rowspan="4" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>失败</td>
+    <td class="xl71" rowspan="4" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>安全测试</td>
+    <td class="xl73" rowspan="4" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>高</td>
+    <td class="xl71" rowspan="4" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>核心</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl74" x:str>2. 数据库中存在含XSS代码的TaskID配置</td>
+    <td class="xl74" x:str>2. 传入含XSS代码的TaskID</td>
+    <td class="xl74" x:str>2. 报告中无恶意脚本执行</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl78"></td>
+    <td class="xl74" x:str>3. 生成HTML报告</td>
+    <td class="xl78"></td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl75"></td>
+    <td class="xl76" x:str>4. 查看报告内容</td>
+    <td class="xl75"></td>
+   </tr>
+   <tr height="20" style='height:15.00pt;mso-height-source:userset;mso-height-alt:300;'>
+    <td class="xl71" height="60" rowspan="3" style='height:45.00pt;border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>TC-026</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>易用性测试</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>API文档完整性</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>1. 服务已启动</td>
+    <td class="xl72" x:str>1. 访问API文档（/docs）</td>
+    <td class="xl72" x:str>1. 所有API均有详细说明</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>易用性测试</td>
+    <td class="xl77" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>中</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>重要</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl74" x:str>2. 检查文档完整性</td>
+    <td class="xl74" x:str>2. 包含参数示例和返回值说明</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl75"></td>
+    <td class="xl76" x:str>3. 文档结构清晰，易于理解</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;mso-height-source:userset;mso-height-alt:300;'>
+    <td class="xl71" height="60" rowspan="3" style='height:45.00pt;border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>TC-027</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>易用性测试</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>错误提示友好性</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>1. 服务已启动</td>
+    <td class="xl72" x:str>1. 发送无效请求</td>
+    <td class="xl72" x:str>1. 错误信息清晰明了</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>易用性测试</td>
+    <td class="xl77" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>中</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>重要</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl74" x:str>2. 查看错误信息</td>
+    <td class="xl74" x:str>2. 包含问题描述和解决建议</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl75"></td>
+    <td class="xl76" x:str>3. 语言通俗易懂</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;mso-height-source:userset;mso-height-alt:300;'>
+    <td class="xl71" height="60" rowspan="3" style='height:45.00pt;border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>TC-028</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>可靠性测试</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>7x24小时稳定性</td>
+    <td class="xl72" x:str>1. 服务已启动</td>
+    <td class="xl72" x:str>1. 持续7x24小时运行服务</td>
+    <td class="xl72" x:str>1. 服务稳定运行，无崩溃</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>可靠性测试</td>
+    <td class="xl79" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>低</td>
+    <td class="xl71" rowspan="3" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>一般</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl74" x:str>2. 数据库中存在有效的TaskID配置</td>
+    <td class="xl74" x:str>2. 每小时提交一次异步任务</td>
+    <td class="xl74" x:str>2. 任务成功率&gt;99.9%</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl75"></td>
+    <td class="xl76" x:str>3. 验证所有任务结果</td>
+    <td class="xl76" x:str>3. 性能无明显下降</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;mso-height-source:userset;mso-height-alt:300;'>
+    <td class="xl71" height="80" rowspan="4" style='height:60.00pt;border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>TC-029</td>
+    <td class="xl71" rowspan="4" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>可靠性测试</td>
+    <td class="xl71" rowspan="4" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>数据库故障恢复</td>
+    <td class="xl72" x:str>1. 服务已启动</td>
+    <td class="xl72" x:str>1. 提交异步任务</td>
+    <td class="xl72" x:str>1. 数据库恢复后，任务继续执行</td>
+    <td class="xl71" rowspan="4" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="4" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="4" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>可靠性测试</td>
+    <td class="xl77" rowspan="4" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>中</td>
+    <td class="xl71" rowspan="4" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>重要</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl74" x:str>2. 数据库中存在有效的TaskID配置</td>
+    <td class="xl74" x:str>2. 断开数据库连接</td>
+    <td class="xl74" x:str>2. 最终完成任务</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl78"></td>
+    <td class="xl74" x:str>3. 恢复数据库连接</td>
+    <td class="xl78"></td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl75"></td>
+    <td class="xl76" x:str>4. 查看任务状态</td>
+    <td class="xl75"></td>
+   </tr>
+   <tr height="20" style='height:15.00pt;mso-height-source:userset;mso-height-alt:300;'>
+    <td class="xl71" height="80" rowspan="4" style='height:60.00pt;border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>TC-030</td>
+    <td class="xl71" rowspan="4" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>可靠性测试</td>
+    <td class="xl71" rowspan="4" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>网络中断恢复</td>
+    <td class="xl72" x:str>1. 服务已启动</td>
+    <td class="xl72" x:str>1. 提交异步任务</td>
+    <td class="xl72" x:str>1. 网络恢复后，任务继续执行</td>
+    <td class="xl71" rowspan="4" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="4" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>通过</td>
+    <td class="xl71" rowspan="4" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>可靠性测试</td>
+    <td class="xl77" rowspan="4" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>中</td>
+    <td class="xl71" rowspan="4" style='border-right:1.0pt solid #DDDDDD;border-bottom:1.0pt solid #DDDDDD;' x:str>重要</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl74" x:str>2. 数据库中存在有效的TaskID配置</td>
+    <td class="xl74" x:str>2. 断开网络连接</td>
+    <td class="xl74" x:str>2. 最终完成任务</td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl78"></td>
+    <td class="xl74" x:str>3. 恢复网络连接</td>
+    <td class="xl78"></td>
+   </tr>
+   <tr height="20" style='height:15.00pt;'>
+    <td class="xl75"></td>
+    <td class="xl76" x:str>4. 查看任务状态</td>
+    <td class="xl75"></td>
+   </tr>
+   <![if supportMisalignedColumns]>
+    <tr width="0" style='display:none;'>
+     <td width="96" style='width:72;'></td>
+     <td width="125" style='width:94;'></td>
+     <td width="266" style='width:200;'></td>
+     <td width="334" style='width:251;'></td>
+     <td width="286" style='width:215;'></td>
+     <td width="78" style='width:59;'></td>
+     <td width="104" style='width:78;'></td>
+     <td width="61" style='width:46;'></td>
+     <td width="78" style='width:59;'></td>
+     <td width="72" style='width:54;'></td>
+    </tr>
+   <![endif]>
+  </table>
+ </body>
+</html>

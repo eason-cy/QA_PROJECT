@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>数据一致性校验报告</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f4f6f9; padding: 20px; }
+        .container { max-width: 1000px; margin: 0 auto; background: white; padding: 30px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        h1 { color: #333; border-bottom: 2px solid #eee; padding-bottom: 10px; }
+        .summary { display: flex; justify-content: space-between; margin-bottom: 20px; background: #fafafa; padding: 15px; border-radius: 5px; }
+        .status-badge { padding: 5px 10px; border-radius: 4px; color: white; font-weight: bold; }
+        .status-success { background-color: #28a745; }
+        .status-fail { background-color: #dc3545; }
+        
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+        th { background-color: #f8f9fa; color: #495057; }
+        tr:nth-child(even) { background-color: #f9f9f9; }
+        
+        /* 差异高亮样式 */
+        .diff-row { background-color: #fff5f5 !important; }
+        .diff-cell { color: #dc3545; font-weight: bold; }
+        .base-val { color: #666; text-decoration: line-through; font-size: 0.9em; margin-right: 5px; }
+        .test-val { color: #28a745; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔍 数据一致性校验报告</h1>
+        
+        <div class="summary">
+            <div>
+                <p><strong>任务 ID:</strong> Unknown</p>
+                <p><strong>执行时间:</strong> 2025-12-04 12:29:34</p>
+                <p><strong>比对模式:</strong> Standard Compare</p>
+            </div>
+            <div style="text-align: right;">
+                <p><strong>环境映射:</strong></p>
+                <p>基准 (Base): Base</p>
+                <p>测试 (Test): Test</p>
+                <br>
+                <span class="status-badge status-fail">
+                    ❌ 发现差异
+                </span>
+            </div>
+        </div>
+
+        
+        <h3>差异详情列表</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Sheet 名称</th>
+                    <th>行号 (Row)</th>
+                    <th>列名 (Column)</th>
+                    <th>基准值 (Base)</th>
+                    <th>对比值 (Test)</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+                <tr class="diff-row">
+                    <td>Sheet1</td>
+                    <td>3</td>
+                    <td>Score</td>
+                    <td>90.0</td>
+                    <td class="test-val">88.0</td>
+                </tr>
+                
+                <tr class="diff-row">
+                    <td>Sheet1</td>
+                    <td>4</td>
+                    <td>Name</td>
+                    <td>Charlie</td>
+                    <td class="test-val">David</td>
+                </tr>
+                
+            </tbody>
+        </table>
+        
+    </div>
+</body>
+</html>
